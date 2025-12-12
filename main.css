@@ -1,0 +1,28 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.team{
+    background-color: thistle;
+    text-align: center;
+}
+.team_items{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+.team_item{
+    width: calc((100% - 20px) /3);
+    margin-top: 10px;
+    border: 1px solid red;
+}
+.team h2{
+    text-transform:uppercase;
+}
+.team_item h4{
+    text-transform: capitalize;
+}
+.team_item h3{
+    text-transform: lowercase;
+}
